@@ -1,0 +1,39 @@
+{
+  "name": "faultline",
+  "version": "0.1.0",
+  "description": "A portable, source-map-aware error envelope for JavaScript realms: capture, move, restore, and group errors across workers, iframes and Node threads.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "faultline": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/",
+    "bench": "node bench.mjs"
+  },
+  "keywords": [
+    "error",
+    "postMessage",
+    "worker",
+    "source-map",
+    "cross-realm",
+    "stack-trace",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "sideEffects": false
+}
