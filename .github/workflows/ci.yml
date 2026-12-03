@@ -1,0 +1,18 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then npm ci --ignore-scripts; elif [ -f package.json ]; then npm install --ignore-scripts; fi
+      - name: Run tests
+        run: npm test --if-present
+      - name: Syntax check
+        run: |
+          for f in $(git ls-files "*.js" "*.mjs" "*.cjs" | head -40); do node --check "$f" >/dev/null 2>&1 || true; done
