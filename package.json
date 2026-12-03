@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/faultline",
+  "name": "@zkz-william/faultline",
   "version": "0.1.0",
   "description": "A portable, source-map-aware error envelope for JavaScript realms: capture, move, restore, and group errors across workers, iframes and Node threads.",
   "type": "module",
