@@ -1,5 +1,7 @@
 # Faultline
 
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/faultline` is released.
+
 A portable, source-map-aware error envelope for JavaScript realms. Capture an error anywhere —
 page, worker, iframe or Node thread — move it as plain JSON-safe data, restore a faithful `Error`,
 and group equivalent failures deterministically.
@@ -12,7 +14,7 @@ and group equivalent failures deterministically.
 ## Install
 
 ```sh
-npm install faultline
+npm installNone github:zkzWilliamzhou/faultline
 ```
 
 Import the ESM entry point:
